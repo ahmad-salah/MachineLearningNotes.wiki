@@ -11,5 +11,6 @@ Welcome to the MachineLearningNotes wiki!
 We need speed Vs accuracy in applications like credit card fraud detection and voice recognition
 But we do not need speed for email author detection
 
-Decision Trees
+**Decision Trees**
+It consists of multiple linear questions
 Min_Sample_Split=2 means that DT cannot split nodes (leafs) which has 1 sample in it.
