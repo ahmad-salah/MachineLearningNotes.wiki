@@ -8,5 +8,8 @@ Welcome to the MachineLearningNotes wiki!
 1. The world is dynamic, but knowledge of the world is static.
 1. The world is open-ended, but knowledge is limited.
 
+We need speed Vs accuracy in applications like credit card fraud detection and voice recognition
+But we do not need speed for email author detection
+
 Decision Trees
 Min_Sample_Split=2 means that DT cannot split nodes (leafs) which has 1 sample in it.
