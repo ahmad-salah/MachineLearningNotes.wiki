@@ -8,3 +8,5 @@ Welcome to the MachineLearningNotes wiki!
 1. The world is dynamic, but knowledge of the world is static.
 1. The world is open-ended, but knowledge is limited.
 
+Decision Trees
+Min_Sample_Split=2 means that DT cannot split nodes (leafs) which has 1 sample in it.
