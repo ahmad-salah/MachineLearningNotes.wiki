@@ -14,3 +14,5 @@ But we do not need speed for email author detection
 **Decision Trees**
 It consists of multiple linear questions
 Min_Sample_Split=2 means that DT cannot split nodes (leafs) which has 1 sample in it.
+
+https://www.facebook.com/groups/1023830961131226
